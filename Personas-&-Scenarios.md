@@ -12,7 +12,7 @@ Personas:
 
 ![alt](https://statcdn.fandango.com/MPX/image/NBCU_Fandango/938/171/BabyDriver_OS_OG.jpg)
 
-**Edward **
+**Edward**
 
 37 year old male in Ontario, Canada
 
