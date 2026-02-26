@@ -1,6 +1,4 @@
-# Cross-Playlist Personas and Scenarios
-
-## Personas:
+# Personas:
 
 ![alt](https://media.istockphoto.com/id/1174212459/photo/mid-adult-male-school-counselor-stands-in-lobby.jpg?s=612x612&w=0&k=20&c=3HkCxeJFd5GXOksYNadPi7Ku_CEW95ed11jE2ei_CVc=)
 
@@ -19,7 +17,7 @@
 Edward is a full-time rideshare and taxi driver who works long, variable hours throughout the week. He chose driving as a career because it allows him to work independently with flexible scheduling. As an introverted person, Edward prefers interactions that are polite but brief, and he values tools that help reduce the need for small talk with passengers.
 Music has played an important role in his job. He has noticed that when passengers enjoy the music, rides tend to feel smoother and ratings are higher. Over time, Edward has subscribed to multiple music streaming services. Managing these services separately has become frustrating, especially while driving. Edward wants to offer passengers the ability to choose and queue songs during their ride, but without having to engage in long conversations. His goals include: allowing passengers to select and queue songs easily, and  to reduce awkward or extended conversations with riders while still providing an enjoyable service. 
 
-## Scenarios:
+# Scenarios:
 
 **Jacob can’t find a song:** One day, Jacob goes out on a walk and decides to play one of his favorite playlists. However, as he opens his Spotify, he realizes that some songs are missing. After later inspection, Jacob comes to the conclusion that an indie producer has had his songs removed from the app. Frustrated, Jacob decides that he can’t go on his walk without some of his favorite songs, and desperately wants to find a compromise to play any song he wants.
 
