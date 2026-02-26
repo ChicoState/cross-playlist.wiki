@@ -10,7 +10,7 @@ A mobile app that allows users to create playlists of music from different platf
 
 # User-Centered Design Artifacts
 
-* [Personas and Scenarios](Personas-&-Scenarios/)
+* [Personas and Scenarios](Personas-And-Scenarios/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
