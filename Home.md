@@ -19,7 +19,7 @@ A mobile app that allows users to create playlists of music from different platf
 
 **Executive Summary**
 
-[Full phase I report](phaseI/)
+[Full phase I report](Phase-1/)
 
 # Phase II: Refining interaction and designing wireframes
 
