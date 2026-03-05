@@ -19,5 +19,3 @@
 ## Caveats
 
 One main caveat our UX team faced is the lack of viable competitors, or abundance thereof, based on how method of discovery. Many of our competitors are either dominant, almost monopoly applications such as YouTube, whilst the other end of the spectrum leads to nearly unused open source projects. With this in mind, we also faced the problem of deciding on differing scenarios for the use of our application, as it is, in simple terms, a music listening app. Lastly, our team is also fairly new to the methods of evaluation we performed, as we had little experience beforehand regarding Competitive Analysis and Heuristic Evaluation.
-
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
