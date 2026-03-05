@@ -19,7 +19,7 @@ A mobile app that allows users to create playlists of music from different platf
 
 **Executive Summary**
 * Competitive analysis revealed that there were significantly usable, but they either were **missing desired music**, **required online services to use**, or **had constant ads**
-* Heuristic evaluation of a dominant competitor in the market seemed to fail in error prevention and complexity
+* Heuristic evaluation of a frequently used competitor seemed to fail in error prevention and complexity
 * Development of personas and scenarios confirm the findings of analysis and evaluations. Users want:
   * An application that **can be used offline**, as opposed to only online.
   * Little to no ads that obstruct their use.
