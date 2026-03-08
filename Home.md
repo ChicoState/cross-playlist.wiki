@@ -19,13 +19,13 @@ A mobile app that allows users to create playlists of music from different platf
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
 **Executive Summary**
-* Competitive analysis revealed that there were significantly usable, but they either were **missing desired music**, **required online services to use**, or **had constant ads**
-* Heuristic evaluation of a frequently used competitor seemed to fail in error prevention and complexity
-* Development of personas and scenarios confirm the findings of analysis and evaluations. Users want:
-  * An application that **can be used offline**, as opposed to only online.
-  * Little to no ads that obstruct their use.
-  * Easy and safe access to desired music
-* Our created Sketches and Diagrams implement important features, such as **searching by platform**, and **ease of app traversal**.
+* Competitive analysis revealed that existing solutions were largely usable, but they either had **missing desired music**, **required online services to use**, or **had constant ads**
+* Heuristic evaluation of multiple competitors identified consistent weaknesses in error prevention and flexibility, particularly around managing playlists and safely handling user actions
+* Development of personas and scenarios confirmed the findings of our analysis and evaluations. Users want:
+   * An application that **can be used offline**, as opposed to only online
+   * Little to no ads that obstruct or interrupt their experience
+   * Easy and safe access to desired music across multiple platforms
+* Our sketches and diagrams translate these findings into an initial design, implementing important features such as **searching by platform** and **ease of app traversal**, while incorporating safeguards like confirmation steps before destructive actions
 
 [Full phase I report](Phase-1/)
 
