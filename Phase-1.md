@@ -23,7 +23,7 @@ Developing Personas and Scenarios for our product helped tremendously in allowin
 
 ## Conclusions
 
-After our evaluation, we discovered that the demographics for our potential userbase is incredibly vast and diverse. With that in mind, however, we found that while users will have different needs for the app, the way they use it will likely be nearly identical. This led us to believe that our app should focus on a low-effort, safe and streamlined experience. This will likely mean having a minimalistic interface without too many different windows, as well as excluding the use of obnoxious ads or pop-ups. The app should also be responsive, telling a user when they make actions such as adding/queueing a song, as well as being easy to understand, using a playlist creation/deleting system similar to that of our competitors so that a user can quickly accomodate to it. 
+After our evaluation, we discovered that the demographics for our potential userbase is incredibly vast and diverse. With that in mind, however, we found that while users will have different needs for the app, the way they use it will likely be nearly identical. This led us to believe that our app should focus on a low-effort, safe and streamlined experience. This will likely mean having a minimalistic interface without too many different windows, as well as excluding the use of obnoxious ads or pop-ups. The app should also be responsive, telling a user when they make actions such as adding/queueing a song, as well as being easy to understand, using a playlist creation/deleting system similar to that of our competitors so that a user can quickly accommodate to it. 
 
 ## Caveats
 
