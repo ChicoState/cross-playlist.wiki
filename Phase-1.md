@@ -1,9 +1,9 @@
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
 ## Introduction
-Cross Playlist is an app that seeks to allow the creation of playlists of music from varying different platforms in a centralized place. In doing this, the app seeks to solve the problem of users needing to switch between different applications to play the music that they desire with a simplified interface.
+Cross Playlist is an app that seeks to allow the creation of playlists of music from multiple platforms in one centralized place. In doing so, the app aims to solve the problem of users having to switch between applications to play the music they want, with a simplified interface.
 
-During this interval of work, we have done competitive analysis and heuristic evaluation of multiple potential competitors of our app to decide the key components of our application. Once done, we opted to create sketches and diagrams of our future application based on potential user needs.
+During this period of work, we conducted competitive analysis and heuristic evaluation of multiple potential competitors to our app to identify the key components of our application. Once done, we opted to create sketches and diagrams of our future application based on potential user needs.
 
 ## Methods
 
