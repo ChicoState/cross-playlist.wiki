@@ -7,7 +7,11 @@ During this interval of work, we have done competitive analysis and heuristic ev
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+When doing research for Cross Playlist, we performed numerous research methods, each allowing us to gain better insight on potential issues with similar apps and how we can improve upon them. Our first method of research was competitive analysis, where we discovered three potential competitors and listed down their strengths, weaknesses, quality level and price. This first method of analysis was a great start in helping us refine our ideas to be implemented in our own app.
+
+After that, our second method was heuristic evaluation, where we picked two of our competitors and critiqued them more closely. By doing this, we are able to evaluate other apps in many specific categories, helping us gain more insight in the strengths and pain points for a user of the app. One of our focuses for our evaluation was the process of manually downloading music, which while it isn't specifically an app on its own, it's still a method that many users will use and prefer over our app or our competitors. In doing this, we had an in depth evaluation of the app and graded it based on our set categories with a score between 1-10, with the categories we used being Visibility of System Status, Match Between the System and the Real World, User Control and Freedom, Consistency and Standards, Error Prevention, Recognition Rather than Recall, Flexibility and Efficiency of Use, Aesthetic and Minimalist Design, Help Users Recognize, Diagnose, and Recover from Errors, and Help and Documentation.
+
+Lastly, we opted to create personas and scenarios based on the demographics that would use our app. This includes creating a certain 'character' with their own name, background, personality and goals. Each persona would also have a few given scenarios which goes into detail on what the user's qualms are and how they wish to remedy them by using the app, highlighting their expectations and desired outcomes.
 
 ## Findings
 
@@ -19,8 +23,8 @@ Developing Personas and Scenarios for our product helped tremendously in allowin
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+After our evaluation, we discovered that the demographics for our potential userbase is incredibly vast and diverse. With that in mind, however, we found that while users will have different needs for the app, the way they use it will likely be nearly identical. This led us to believe that our app should focus on a low-effort, safe and streamlined experience. This will likely mean having a minimalistic interface without too many different windows, as well as excluding the use of obnoxious ads or pop-ups. The app should also be responsive, telling a user when they make actions such as adding/queueing a song, as well as being easy to understand, using a playlist creation/deleting system similar to that of our competitors so that a user can quickly accomodate to it. 
 
 ## Caveats
 
-One main caveat our UX team faced is the lack of viable competitors, or abundance thereof, based on how method of discovery. Many of our competitors are either dominant, almost monopoly applications such as YouTube, whilst the other end of the spectrum leads to nearly unused open source projects. With this in mind, we also faced the problem of deciding on differing scenarios for the use of our application, as it is, in simple terms, a music listening app. Lastly, our team is also fairly new to the methods of evaluation we performed, as we had little experience beforehand regarding competitive analysis and heuristic evaluation.
+One main caveat our UX team faced is the lack of viable competitors, or abundance thereof, based on how method of discovery. Many of our competitors are dominant, almost monopoly applications such as YouTube, whilst the other end of the spectrum leads to nearly unused open-source projects. With this in mind, we also faced the problem of deciding on differing scenarios for the use of our application, as it is, in simple terms, a music listening app. Lastly, our team is also fairly new to the methods of evaluation we performed, as we had little experience beforehand regarding competitive analysis and heuristic evaluation.
