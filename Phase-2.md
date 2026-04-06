@@ -6,7 +6,7 @@
 ## Methods
 
 
-# Findings
+## Findings
 
 
 ## Conclusions
