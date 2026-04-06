@@ -31,11 +31,11 @@ A mobile app that allows users to create playlists of music from different platf
 
 **Executive Summary**
 
-[Full phase II report](phaseII/)
+[Full phase II report](Phase-2/)
 
 # Phase III: Prototypes and User Testing
 
 **Executive Summary**
 
-[Full phase III report](phaseIII/)
+[Full phase III report](Phase-3/)
 
