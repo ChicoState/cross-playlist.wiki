@@ -13,7 +13,7 @@ In testing our Cognitive Walkthroughs, we asked a few of our UX peers to evaluat
 In the end, each evaluator submitted a brief write-up of their successes and failures during their walkthrough, and whether or not they could complete each goal. This feedback was very helpful, and allowed us to review them for furthering our app's progress in terms of usability.
 
 ## Findings
-After receiving the results from our Cognitive Walkthroughs, we were able to revise and finish our wireframes to be more sufficient for our given scenarios. This included
+After receiving the results from our Cognitive Walkthroughs, we were able to revise and finish our wireframes to be more sufficient for our given scenarios. Our evaluators had relative success in completing the given tasks, but there were a number of issues they ran into regarding clarity or lack of features. Mainly, evaluators had trouble discovering how to change the song platform they're searching on. Otherwise, other minor issues included finding the song queue or figuring out how to edit and delete their playlists. After receiving our evaluations, our research led us to understand that this lack of features could be troublesome for many users wanting to use our app.
 
 ## Conclusions
 
