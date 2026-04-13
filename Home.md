@@ -4,7 +4,7 @@ A mobile app that allows users to create playlists of music from different platf
 
 ## UX Team Members
 
-* **[David Wilson](https://github.com/ChicoState/ux-DavWils)** - Initial Sketches, Diagrams, Wireframes, Analysis and Evaluations
+* **[David Wilson](https://github.com/ChicoState/ux-DavWils)** - Initial Sketches, Diagrams, Wireframes, Analysis and Evaluations, Phase I/Phase II Executive Summaries and Reports.
 * **[Jesse Dalton](https://github.com/ChicoState/ux-jdaltongit)** - Initial Sketches, Diagrams, Wireframes, Analysis and Evaluations
 
 # User-Centered Design Artifacts
