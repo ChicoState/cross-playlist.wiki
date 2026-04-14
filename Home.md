@@ -30,10 +30,11 @@ A mobile app that allows users to create playlists of music from different platf
 # Phase II: Refining interaction and designing wireframes
 
 **Executive Summary**
-* **Informal Feedback** revealed opportunities for improvement regarding usability with functions such as:
+* **Informal Feedback** gathered during the SE team's demo revealed opportunities for improvement regarding usability with functions such as:
    * **Importing playlists** from other apps, such as YouTube or Spotify, as playlists for our app.
    * **Similar song radio/recommendations** for users listening to music in our app.
-* **Cognitive Walkthroughs** highlighted missing concepts in our app's wireframes, such as a **back button** or **readability of the current search platform.**
+* **Cognitive Walkthroughs** conducted by four external UX evaluators highlighted missing concepts in our app's wireframes, such as a **back button** on certain screens or **making actions to perform clearer.**
+* These findings directly influenced updates to our wireframes, with improvements made to navigation clarity, back button placement, and clearer indication of available actions at each step.
 * **Wireframes** were created to offer a grounded vision of our project's main features, including:
    * A search menu that can **toggle between music platforms** to search for songs, as well as play songs, or add them to playlists.
    * A **current song overlay** to display the song currently being played, as well as the queue of songs to be played after.
