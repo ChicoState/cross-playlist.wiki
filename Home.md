@@ -12,7 +12,7 @@ A mobile app that allows users to create playlists of music from different platf
 * [Personas and Scenarios](Personas-And-Scenarios/)
 * [Sketches and Diagrams](Sketches-And-Diagrams/)
 * [Wireframes](Wireframes/)
-* [Prototype](#) - Coming Soon
+* [Prototype](Prototype/) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
