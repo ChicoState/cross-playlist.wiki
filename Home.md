@@ -6,6 +6,7 @@ A mobile app that allows users to create playlists of music from different platf
 
 * **[David Wilson](https://github.com/ChicoState/ux-DavWils)** - Initial Sketches, Diagrams, Wireframes, Analysis and Evaluations, Prototype, User Testing, Phase I/II/III Executive Summaries and Reports.
 * **[Jesse Dalton](https://github.com/ChicoState/ux-jdaltongit)** - Initial Sketches, Diagrams, Wireframes, Analysis and Evaluations, Phase I/Phase II Executive Summaries and Reports.
+* **[Edgar Rangel](https://github.com/ChicoState/ux-legendspy-1)** - Initial Sketches, Wireframes, Analysis and Evaluation, User Testing, Phase I/II/III outlines, III Executive summary and report.
 
 # User-Centered Design Artifacts
 
@@ -45,6 +46,16 @@ A mobile app that allows users to create playlists of music from different platf
 # Phase III: Prototypes and User Testing
 
 **Executive Summary**
+* **Usability Test Plan** created an outline on how our team could conduct our User tests, how we would choose the Participants, and how they would interact with our application such as:
+   * How we would design our study 
+   * What are we explecting from these tests
+   * What we want our users to be able to do 
+* **Prototype** updated and refined our previous wireframe to provide a better visualization of how our users would interact with our app, including:
+   * 
+* **Protocol Design** a professionalized user testing plan defining how sessions will be conducted, evaluated, and documented such as: 
+ * Gathering feedback through think aloud testing sessions and task satisfaction ratings
+ * Measuring user confidence, task completion, ease of use, and satisfaction with the prototype UI
+ * Identifying app strengths and opportunities for improvement 
 
 [Full phase III report](Phase-3/)
 
