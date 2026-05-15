@@ -52,7 +52,7 @@ A mobile app that allows users to create playlists of music from different platf
    * What are we expecting from these tests
    * What we want our users to be able to do 
 * **Prototype** updated and refined our previous wireframe to provide a better visualization of how our users would interact with our app, including: 
-   * **Protocol Design** a professionalized user testing plan defining how sessions will be conducted, evaluated, and documented, such as: 
+   * **Protocol Design** - a professionalized user testing plan defining how sessions will be conducted, evaluated, and documented, such as: 
    * Gathering feedback through think-aloud testing sessions and task satisfaction ratings
    * Measuring user confidence, task completion, ease of use, and satisfaction with the prototype UI
    * Identifying app strengths and opportunities for improvement 
