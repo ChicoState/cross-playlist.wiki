@@ -1,18 +1,10 @@
-# Usability Test Protocol
-
-This protocol was used to conduct usability testing sessions for the Cross Playlist 
-prototype. It includes the moderator script, background questions, five tasks, and 
-debrief questions used in each session.
-
-[View Full Protocol Document](https://docs.google.com/document/d/1GahqyysG0Tj8vuhI4nqtSrhS3rmn8XADW3VWriF9-Ag/edit?usp=sharing)
-
 ## Introduction Script
 
 Following informed consent, the moderator read the following to each participant:
 
 Thank you for agreeing to participate. For the next 30 minutes, we will be looking 
 at an app to gauge your confidence while interacting with it. We want to know how 
-you would use the app, and how easy it would be to complete certain tasks. This 
+you would use the app and how easy it would be to complete certain tasks. This 
 evaluation is not to test you, but rather to test the app.
 
 During this session, we will be using a camera to record, so we can go back and 
@@ -97,3 +89,5 @@ how would you rate completing this task? Why?
 * Were there any tasks that you found difficult to complete?
 * Was the overall UI easy to navigate?
 * Are there any other features you would recommend?
+
+[View Full Protocol Document](https://docs.google.com/document/d/1GahqyysG0Tj8vuhI4nqtSrhS3rmn8XADW3VWriF9-Ag/edit?usp=sharing)
