@@ -5,7 +5,7 @@ A mobile app that allows users to create playlists of music from different platf
 ## UX Team Members
 
 * **[David Wilson](https://github.com/ChicoState/ux-DavWils)** - Initial Sketches, Diagrams, Wireframes, Analysis and Evaluations, Prototype, User Testing, Phase I/II/III Executive Summaries and Reports.
-* **[Jesse Dalton](https://github.com/ChicoState/ux-jdaltongit)** - Initial Sketches, Diagrams, Wireframes, Analysis and Evaluations, Phase I/Phase II Executive Summaries and Reports.
+* **[Jesse Dalton](https://github.com/ChicoState/ux-jdaltongit)** - Initial Sketches, Diagrams, Wireframes, Analysis and Evaluations, Protocol, User Testing Phase I/Phase II/Phase III Executive Summaries and Reports.
 * **[Edgar Rangel](https://github.com/ChicoState/ux-legendspy-1)** - Initial Sketches, Wireframes, Analysis and Evaluation, User Testing, Phase I/II/III outlines, III Executive summary and report.
 
 # User-Centered Design Artifacts
@@ -14,6 +14,7 @@ A mobile app that allows users to create playlists of music from different platf
 * [Sketches and Diagrams](Sketches-And-Diagrams/)
 * [Wireframes](Wireframes/)
 * [Prototype](https://www.figma.com/design/RJpFfhDEXZBB9vYHgKveCM/Prototype?node-id=0-1&t=VePJiWbeKSwUMvd0-1)
+* [Protocol](https://docs.google.com/document/d/1GahqyysG0Tj8vuhI4nqtSrhS3rmn8XADW3VWriF9-Ag/edit?usp=sharing)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
