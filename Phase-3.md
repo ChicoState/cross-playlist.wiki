@@ -17,14 +17,14 @@ Our study was formative, using a think-aloud protocol where participants narrate
 their thought process while interacting with the prototype. This helped us understand 
 not just whether tasks were completed, but why participants made the choices they did. 
 Each participant completed five structured tasks and provided ease-of-use and 
-satisfaction ratings on a 1 to 5 scale after each one. Qualitative data was also 
+satisfaction ratings on a 1 to 5 scale after each one. Qualitative data were also 
 collected through open-ended debrief questions at the end of each session.
 
-For our study we had n=6 student participants from the same UX class, all interacting 
+For our study, we had n=6 student participants from the same UX class, all interacting 
 with the same [Figma Prototype](https://www.figma.com/design/RJpFfhDEXZBB9vYHgKveCM/Prototype?node-id=0-1&t=VePJiWbeKSwUMvd0-1) 
-individually and following the moderator [Protocol](Protocol). Sessions were conducted 
-in library study rooms with a moderator and participant present, and observations were 
-recorded through written notes which were then transferred to the data spreadsheet.
+individually and following the moderator [Protocol](https://docs.google.com/document/d/1GahqyysG0Tj8vuhI4nqtSrhS3rmn8XADW3VWriF9-Ag/edit?usp=sharing). Sessions were conducted 
+In library study rooms with a moderator and participant present, observations were made 
+recorded through written notes, which were then transferred to the data spreadsheet.
 
 ### Tasks and Their UX Rationale
 
@@ -95,7 +95,7 @@ blocking issues, but came up often enough to be worth considering.
 All six participants said overall navigation was easy and responded positively to the 
 cross-platform concept and dark UI.
 
-[Data Collection](Data)
+[Data Collection](https://docs.google.com/spreadsheets/d/1PVV430exYuN2FbZzYzfRQGz0zyOegYIxmlqOnbhHprk/edit?usp=sharing)
 
 ## Conclusions
 
