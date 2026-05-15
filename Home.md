@@ -15,6 +15,7 @@ A mobile app that allows users to create playlists of music from different platf
 * [Wireframes](Wireframes/)
 * [Prototype](https://www.figma.com/design/RJpFfhDEXZBB9vYHgKveCM/Prototype?node-id=0-1&t=VePJiWbeKSwUMvd0-1)
 * [Protocol](https://docs.google.com/document/d/1GahqyysG0Tj8vuhI4nqtSrhS3rmn8XADW3VWriF9-Ag/edit?usp=sharing)
+* [Usability Test Data](https://docs.google.com/spreadsheets/d/1PVV430exYuN2FbZzYzfRQGz0zyOegYIxmlqOnbhHprk/edit?usp=sharing)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
