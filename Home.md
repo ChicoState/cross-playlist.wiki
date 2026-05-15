@@ -47,15 +47,18 @@ A mobile app that allows users to create playlists of music from different platf
 # Phase III: Prototypes and User Testing
 
 **Executive Summary**
-* **Usability Test Plan** created an outline on how our team could conduct our User tests, how we would choose the Participants, and how they would interact with our application, such as:
-   * How we would design our study 
-   * What are we expecting from these tests
-   * What we want our users to be able to do 
-* **Prototype** updated and refined our previous wireframe to provide a better visualization of how our users would interact with our app, including: 
-   * **Protocol Design** - a professionalized user testing plan defining how sessions will be conducted, evaluated, and documented, such as: 
-   * Gathering feedback through think-aloud testing sessions and task satisfaction ratings
-   * Measuring user confidence, task completion, ease of use, and satisfaction with the prototype UI
-   * Identifying app strengths and opportunities for improvement 
+* **Prototype** refined our previous wireframes into an interactive design, improving UI clarity and preparing the app for task-based usability testing across core features, including:
+   * **Cross-platform search and playback** across multiple music services
+   * **Playlist creation and management**, including adding and organizing songs
+   * **Queue functionality** for managing songs to be played next
+* **Usability Testing** conducted with 6 participants using a think-aloud protocol revealed:
+   * High overall task completion (~96%) and positive reception of the **dark UI** and cross-platform concept
+   * Recurring confusion around the **platform switch icon** and lack of an **"add song" button** within the playlist view
+   * A missing **"create new playlist"** option inside the "add to playlist" menu that multiple participants expected
+* **Protocol** formalized session structure and data collection, including:
+   * Moderator scripts and think-aloud instructions
+   * Per-task **ease-of-use and satisfaction ratings** (1–5 scale)
+   * Debrief questions to capture overall impressions and feature suggestions 
 
 [Full phase III report](Phase-3/)
 
