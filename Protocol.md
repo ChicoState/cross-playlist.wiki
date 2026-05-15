@@ -7,17 +7,16 @@ at an app to gauge your confidence while interacting with it. We want to know ho
 you would use the app and how easy it would be to complete certain tasks. This 
 evaluation is not to test you, but rather to test the app.
 
-During this session, we will be using a camera to record, so we can go back and 
-re-evaluate in the event that we missed something. Once the process is complete, 
-we will delete the personal recording. Any personal information related to you will 
-not be included and will be strictly confidential.
+During this session, a moderator will be present to take notes on your interactions. 
+Any personal information related to you will not be included and will be strictly 
+confidential.
 
 While you interact with the app, I would like to ask you to think out loud, so I 
 know what you are thinking throughout the evaluation. Be sure to tell me what 
 interactions you find satisfying and which may be rather frustrating to use, as 
 well as any other thoughts you may have.
 
-This prototype was created in Figma and some interactions may be simplified or may 
+This prototype was created in Figma, and some interactions may be simplified or may 
 not fully reflect how a real app behaves. Some actions may not result in visible 
 updates, but please proceed as if they were successful.
 
